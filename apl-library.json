@@ -1,0 +1,20 @@
+{
+  "name": "phonetics",
+  "package": "phonetics",
+  "version": "1.0.0",
+  "title": "مكتبة phonetics — مكتبة phonetics للغة APL للغة APL",
+  "description": "مكتبة phonetics للغة APL. كلمات عربية للغة APL تلف حزمة phonetics.",
+  "entry": "phonetics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "phonetics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "phonetics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-phonetics"
+}
