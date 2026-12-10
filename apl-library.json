@@ -3,7 +3,7 @@
  "package": "phonetics",
  "version": "1.0.0",
  "title": "مكتبة phonetics للغة APL",
- "description": "مكتبة phonetics للغة APL. كلمات عربية للغة APL تلف حزمة phonetics.",
+ "description": "مفاتيح لفظية للبحث التقريبي بأسماء عربية: Metaphone وSoundex وNYSIIS.",
  "entry": "phonetics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
